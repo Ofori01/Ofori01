@@ -54,7 +54,7 @@ I build practical software systems with a backend-first mindset: clean APIs, rel
     </td>
     <td width="50%">
       <h3>Show Me Skill</h3>
-      <p>Codex skill that maps a codebase into an evidence-backed isometric system view with file and line citations.</p>
+      <p>Agent skill that maps a codebase into an evidence-backed isometric system view with file and line citations.</p>
       <p><a href="https://github.com/Ofori01/show-me">Repository</a></p>
     </td>
   </tr>
