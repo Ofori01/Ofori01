@@ -53,9 +53,9 @@ I build practical software systems with a backend-first mindset: clean APIs, rel
       <p><a href="https://github.com/Ofori01/swift-aid-backend">Backend</a> | <a href="https://github.com/Ofori01/swift-aid-admin">Admin</a> | <a href="https://github.com/Ofori01/swift-aid-mobile-user">User App</a> | <a href="https://github.com/Ofori01/swift-aid-mobile-responder">Responder App</a></p>
     </td>
     <td width="50%">
-      <h3>Video Downloader</h3>
-      <p>TypeScript web app for downloading videos through a clean, deployed interface.</p>
-      <p><a href="https://github.com/Ofori01/video-downloader">Repository</a> | <a href="https://video-downloader-tau-amber.vercel.app">Live App</a></p>
+      <h3>Show Me Skill</h3>
+      <p>Codex skill that maps a codebase into an evidence-backed isometric system view with file and line citations.</p>
+      <p><a href="https://github.com/Ofori01/show-me">Repository</a></p>
     </td>
   </tr>
   <tr>
@@ -65,9 +65,9 @@ I build practical software systems with a backend-first mindset: clean APIs, rel
       <p><a href="https://github.com/Ofori01/video-streaming-project">Repository</a> | <a href="https://video-streaming-project-blush.vercel.app">Live App</a></p>
     </td>
     <td width="50%">
-      <h3>Digital Comics Portal</h3>
-      <p>Angular and Express.js platform for browsing, uploading, and managing digital comics.</p>
-      <p><a href="https://github.com/Ofori01/comicsPortal">Repository</a></p>
+      <h3>Google Workspace MCP</h3>
+      <p>Comprehensive MCP server and CLI for controlling Gmail, Calendar, Docs, Sheets, Slides, Drive, and more through AI workflows.</p>
+      <p><a href="https://github.com/Ofori01/google_workspace_mcp">Repository</a></p>
     </td>
   </tr>
 </table>
